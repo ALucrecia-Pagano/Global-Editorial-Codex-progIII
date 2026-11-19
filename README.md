@@ -1,6 +1,14 @@
+![Vista previa de Editorial Codex](docs/social-preview.png)
+
 # Librería Editorial Codex · Global de Programación III
 
 Librería web que conecta el frontend del primer parcial (HTML, CSS y JavaScript nativos) con la API del TP de los capítulos 1 a 4 (FastAPI + PostgreSQL), servida con Nginx y desplegada en Easypanel.
+
+## Stack
+- Frontend: HTML5, CSS3 y JavaScript nativo, servido con Nginx.
+- Backend: Python 3.12, FastAPI, SQLModel/SQLAlchemy async y Alembic.
+- Base de datos: PostgreSQL con driver asyncpg.
+- Despliegue: Docker y Easypanel, con Nginx como reverse proxy de `/api/`.
 
 ## Datos del grupo
 - Materia: Programación III — Tecnicatura Universitaria en Programación, UTN FRM
@@ -9,6 +17,8 @@ Librería web que conecta el frontend del primer parcial (HTML, CSS y JavaScript
 - Grupo: Editorial Codex
 - Integrantes: Liendo Mateo, Avila Lucas, García Juan, Pagano Amanda, Valentini Tiziano
 - URL pública: https://editorial-codex.a2qkmo.easypanel.host/
+
+> Nota: la demo desplegada en Easypanel estuvo disponible durante la cursada y puede no estar activa al momento de consultarla.
 
 ## Estructura del repositorio
 ```text
